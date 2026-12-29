@@ -16,3 +16,4 @@ logs/
 skills/
 .qwen
 .agents
+env
